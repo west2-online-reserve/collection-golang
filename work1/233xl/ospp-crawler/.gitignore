@@ -1,0 +1,11 @@
+# 忽略爬取生成的数据文件与 PDF
+data.json
+data.db
+data.db-journal
+data.db-wal
+data.db-shm
+pdfs/
+
+# 忽略编译生成的二进制文件
+*.exe
+ospp-crawler

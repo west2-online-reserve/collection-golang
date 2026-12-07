@@ -29,5 +29,11 @@ func main() {
 	}
 
 	fmt.Println(len(res))
-	fmt.Print(res)
+	for i, year := range res {
+		if i > 0 {
+			fmt.Print(" ")
+		}
+		fmt.Print(year)
+	}
+	fmt.Println()
 }
