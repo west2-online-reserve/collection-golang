@@ -10,7 +10,6 @@
 - **Bonus 1（申请书 PDF）**：调用 `POST https://summer.ospp.ac.cn/2025/api/publicApplication`，并发下载中选项目的申请书 PDF 至 `pdfs/` 目录。
 - **Bonus 2（并发爬取与加速比）**：通过 Goroutine + Worker Pool 并发抓取，自动对比串行与并发耗时并输出加速比。
 - **Bonus 3（SQLite 存储）**：使用纯 Go SQLite 驱动 `modernc.org/sqlite` 将全部项目数据写入 `data.db`。
-- **`.gitignore`**：已忽略 `data.json`、`data.db`、`pdfs/` 及编译产物。
 
 ## 运行方式
 
